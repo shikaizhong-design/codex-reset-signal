@@ -3,16 +3,15 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2138708920264990785",
-  "lastCheckedAt": "2026-12-31T19:26:10.190Z",
-  "lastSuccessAt": "2026-12-31T19:26:10.190Z",
-  "lastRunStatus": "checked-18-posts",
-  "postsScanned": 977,
+  "sinceId": "2138759663550452084",
+  "lastCheckedAt": "2027-01-01T00:53:49.450Z",
+  "lastSuccessAt": "2027-01-01T00:53:49.450Z",
+  "lastRunStatus": "checked-1-posts",
+  "postsScanned": 978,
   "matches": [
     {
       "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
       "id": "2138509638547222619",
-      "canonicalId": "2138509638547222619",
       "text": "@Cowsep Tomorrow = Reset",
       "createdAt": "2026-12-31T05:36:44.000Z",
       "url": "https://x.com/thsottiaux/status/2138509638547222619",
@@ -32,15 +31,14 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-31T19:26:10.222Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-31T19:26:10.222Z"
+      ]
     },
     {
       "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
       "id": "2138488687654748540",
-      "canonicalId": "2138488687654748540",
       "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
       "createdAt": "2026-12-31T04:13:28.000Z",
       "url": "https://x.com/thsottiaux/status/2138488687654748540",
@@ -84,10 +82,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-31T19:26:10.199Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-31T19:26:10.199Z"
+      ]
     },
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
@@ -1578,15 +1576,16 @@
     "2138543053027909717": "313063e455b13601f699044639d2fce47b5f39256162e3d54bd4dac3ef4546aa",
     "2138705110570336332": "a35828eaf96f6b5b8bc5059b1e125fdcc98ddca0bdbda4cec32ee17d0d211c74",
     "2138705787627417750": "b590c9e29980ad2034500f86a08517fbbd13d4353a11c2641657f6239c23dd90",
-    "2138708920264990785": "e322a07ee9818aab8cd37c255073764c15fcf055fadd6dadf62fdb53a027a74a"
+    "2138708920264990785": "e322a07ee9818aab8cd37c255073764c15fcf055fadd6dadf62fdb53a027a74a",
+    "2138759663550452084": "0e87d97d8ffa2b6b55c09b19c83159b92687f4b3f4944d904ffd5e7ccf8ad563"
   },
   "eventParserVersion": 5,
   "latestObservedPost": {
-    "id": "2138708920264990785",
-    "canonicalId": "2138708920264990785",
-    "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
-    "createdAt": "2026-12-31T18:48:36.000Z",
-    "url": "https://x.com/thsottiaux/status/2138708920264990785",
+    "id": "2138759663550452084",
+    "canonicalId": "2138759663550452084",
+    "text": "5pm PST",
+    "createdAt": "2026-12-31T22:10:14.000Z",
+    "url": "https://x.com/thsottiaux/status/2138759663550452084",
     "media": []
   }
 }
