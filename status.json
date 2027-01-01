@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T07:55:31.618Z",
+  "updatedAt": "2027-01-01T16:31:07.211Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2027-01-01T00:53:49.450Z",
-    "lastSuccessAt": "2027-01-01T00:53:49.450Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2027-01-01T16:31:07.195Z",
+    "lastSuccessAt": "2027-01-01T16:31:07.195Z",
+    "lastRunStatus": "checked-7-posts"
   },
   "latestObservedPost": {
-    "id": "2138759663550452084",
-    "text": "5pm PST",
-    "url": "https://x.com/thsottiaux/status/2138759663550452084",
-    "postCreatedAt": "2026-12-31T22:10:14.000Z"
+    "id": "2138919977566765506",
+    "text": "@davis7 Theo started a lab?",
+    "url": "https://x.com/thsottiaux/status/2138919977566765506",
+    "postCreatedAt": "2027-01-01T08:47:16.000Z"
   },
   "latest": {
     "reset": {
@@ -91,6 +91,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
+      "id": "2138805081932001443",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "postCreatedAt": "2027-01-01T01:10:43.000Z",
+      "detectedAt": "2027-01-01T16:31:07.195Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Enjoy a full usage reset to start the year in style",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Enjoy a full usage reset to start the year in style",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
       "id": "2138509638547222619",
@@ -573,30 +597,6 @@
             "end": null,
             "evidence": "Perhaps also a good time for a banked reset",
             "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "a6fabd09590cac47be5bd963153253f6474ae46827adab01a0182a0b02185c1d",
-      "id": "2120410006273380750",
-      "text": "It’s been a while without resets. Maybe I should come back out of the basement",
-      "url": "https://x.com/thsottiaux/status/2120410006273380750",
-      "postCreatedAt": "2026-11-11T06:55:15.000Z",
-      "detectedAt": "2026-11-11T10:43:03.095Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "It’s been a while without resets",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "It’s been a while without resets",
-            "note": "未形成明确的重置承诺或完成确认"
           }
         }
       ],
