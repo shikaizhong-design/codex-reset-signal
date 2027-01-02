@@ -6,13 +6,12 @@
   "sinceId": "2139257967505821772",
   "lastCheckedAt": "2027-01-02T09:53:23.690Z",
   "lastSuccessAt": "2027-01-02T09:53:23.690Z",
-  "lastRunStatus": "checked-7-posts",
+  "lastRunStatus": "failed-1",
   "postsScanned": 992,
   "matches": [
     {
       "version": "c93eaf9d1f5e676fcc577724fa3166c62ed9c30422540a6b73fdec7634b22d28",
       "id": "2139094921131041121",
-      "canonicalId": "2139094921131041121",
       "text": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
       "createdAt": "2027-01-01T20:22:26.000Z",
       "url": "https://x.com/thsottiaux/status/2139094921131041121",
@@ -32,10 +31,10 @@
           }
         }
       ],
+      "notifiedAt": "2027-01-02T09:53:23.693Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2027-01-02T09:53:23.693Z"
+      ]
     },
     {
       "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
